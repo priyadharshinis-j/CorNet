@@ -81,7 +81,7 @@ Training and the ablation resume from the last checkpoint if they are interrupte
 
 ## Trained model
 
-The trained weights (`cornet_best.pt`, with its pixel and image thresholds) are available at: **[link to be added]**.
+The trained weights (`cornet_best.pt`, with its pixel and image thresholds) are available at:https://github.com/priyadharshinis-j/CorNet/releases/tag/V1.0.
 
 ## Citation
 
