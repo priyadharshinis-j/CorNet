@@ -1,0 +1,9 @@
+# Tested with Python 3.11, CUDA 12.8 and an NVIDIA RTX 5070 Ti Laptop GPU (12 GB)
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.4.6
+opencv-python==5.1.0
+scipy
+pandas
+matplotlib
+pillow
