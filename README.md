@@ -32,7 +32,6 @@ fine-tuning, and no threshold is chosen on a test set.
 | `cornet_v4_eval.py` | Final test on BESTI, CoMoFoD, CASIA-CMFD and COVERAGE |
 | `cornet_v4_robust.py` | Robustness test on the 24 post-processing conditions of CoMoFoD |
 | `cornet_v4_ablation.py` | Ablation study (variants A0–A4 and a repeated run A0b), BESTI test |
-| `cornet_v4_ablation_real.py` | Ablation variants evaluated on CoMoFoD and CASIA-CMFD |
 | `cornet_v4_qualitative.py` | Qualitative figures |
 | `cornet_v4_graphs.py` | Training curves and analysis plots |
 | `cornet_v4_complexity.py` | Parameters, FLOPs, inference time and memory |
@@ -72,7 +71,6 @@ python -u cornet_v4_single.py          # train (about 4.3 days on one 12 GB GPU)
 python -u cornet_v4_eval.py            # final test on the four test sets
 python -u cornet_v4_robust.py          # robustness on CoMoFoD
 python -u cornet_v4_ablation.py        # ablation (about 10 h per variant)
-python -u cornet_v4_ablation_real.py   # ablation variants on CoMoFoD and CASIA-CMFD
 python -u cornet_v4_qualitative.py     # qualitative figures
 python -u cornet_v4_graphs.py          # training curves and analysis plots
 python -u cornet_v4_complexity.py      # model complexity
